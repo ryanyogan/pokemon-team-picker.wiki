@@ -11,16 +11,16 @@ The cadence of this class will be that of what you already know, agile, incremen
 
 I will be available generally two days a week during lunch to help solidify concept that anyone may be struggling with; additionally, I will be holding an advanced follow-up course that you may read as a book on the entire server-side implementation. I should note although it is enjoyable to build out GraphQL servers, it is relatively easy, and we will be focusing on the client side where many of the more "heady" challenges live.
 
-We will be working off of simple sketches, and of course, a feature board! Which lives [here](https://github.com/ryanyogan/pokemon-team-picker/projects/1).  Please take notice that we are keeping things focused to very small "To-Do" items, quality over quantity!
+We will be working off of simple sketches, and of course, a feature board! Which lives [here](https://github.com/ryanyogan/pokemon-team-picker/projects/1).  Please take notice that we are keeping things focused on very small "To-Do" items, quality over quantity!
 
 #### Course Days
 * Day 1 - May 29th, 2018
 
 #### Resources
-* Github Repository: https://github.com/ryanyogan/pokemon-team-picker
-* Project Board: https://github.com/ryanyogan/pokemon-team-picker/projects/1
-* Live Site : https://pokemon.ryanyogan.com/
+* [Github Repository](https://github.com/ryanyogan/pokemon-team-picker)
+* [Project Board](https://github.com/ryanyogan/pokemon-team-picker/projects/1)
+* [Live Site](https://pokemon.ryanyogan.com/)
 * * Note: This live site is updated to the latest HEAD in git, which will be the end of a day, e.g. DAY-01-FINAL
-* Apollo Docs: https://www.apollographql.com/
-* GraphQL Official Site: https://graphql.org/
+* [Apollo Docs](https://www.apollographql.com/)
+* [GraphQL Official Site](https://graphql.org/)
 * Slack Channel: `#graphql-dev-academy`
