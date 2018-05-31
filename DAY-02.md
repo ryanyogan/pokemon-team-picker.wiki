@@ -16,6 +16,6 @@
 * Please get familiar with the Apollo Docs, and explore everything they have to offer! Eventually, I am going to drop a list of my favorite up-to-date resources.  For these particular challenges, it will be very helpful to keep open the [Apollo Query Documentation](https://www.apollographql.com/docs/react/essentials/queries.html) [hint, hint]
 
 ##### Code Challenges
-* Please refer to the [DAY-02-CHALLENGE](https://github.com/ryanyogan/pokemon-team-picker/tree/DAY-02-CHALLENGE) branch which has some helpful little hints.
+* Please refer to the [DAY-02-CHALLENGE](https://github.com/ryanyogan/pokemon-team-picker/tree/DAY-02-CHALLENGE) branch which has some helpful little hints.  Yes, the app should be throwing errors, it will not render at the moment, fixing that would be a great start!
 
 * Writing up the challenges now...
