@@ -14,7 +14,8 @@ I will be available generally two days a week during lunch to help solidify conc
 We will be working off of simple sketches, and of course, a feature board! Which lives [here](https://github.com/ryanyogan/pokemon-team-picker/projects/1).  Please take notice that we are keeping things focused on very small "To-Do" items, quality over quantity!
 
 #### Course Days
-* Day 1 - May 29th, 2018
+* [Day 1 - May 29th, 2018](https://github.com/ryanyogan/pokemon-team-picker/wiki/day-01)
+* [Day 2 - May 30th, 2018](https://github.com/ryanyogan/pokemon-team-picker/wiki/day-02)
 
 #### Resources
 * [Github Repository](https://github.com/ryanyogan/pokemon-team-picker)
