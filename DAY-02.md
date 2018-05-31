@@ -16,3 +16,5 @@ Please refer to the [DAY-02-CHALLENGE](https://github.com/ryanyogan/pokemon-team
 
 * [DAY-02 Challenge - Feature Board](https://github.com/ryanyogan/pokemon-team-picker/projects/1#column-2791523)
 * These are your challenges, feel free to look for optimizations, get as fancy-pants as you would like.  However, at this point we are going for solidifying our understanding of using the `<Query />` component, thus do not feel "my implementation looks strange," the fun is in the learning process!
+
+* Upon completion, please push your branch up to the `ryanyogan/pokemon-team-picker` repository.  Please use the following format for your `final` git branch: `name/day/[challenge|wip|feature-for-master]` for challenges we will always use the "challenge" portion, e.g. `ryogan/day-02/challenge` Please create a Pull Request, we are going to maintain a `master` branch which will hold the instructor code.  We will also maintain classmate branches, down the road things will get a tad competitive (teams).  We are battling Pokemon after all!
