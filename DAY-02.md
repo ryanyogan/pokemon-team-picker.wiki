@@ -1,9 +1,5 @@
 ### Day 02
 ---
-
-#### Summary of the day
-* The day summary is in progress, need to take pretty screenshots :)
-
 #### Resources of the day
 * [GraphQL Spec](https://graphql.org)
 * [Apollo Query Documentation](https://www.apollographql.com/docs/react/essentials/queries.html)
