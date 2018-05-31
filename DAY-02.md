@@ -16,8 +16,7 @@
 * Please get familiar with the Apollo Docs, and explore everything they have to offer! Eventually, I am going to drop a list of my favorite up-to-date resources.  For these particular challenges, it will be beneficial to keep open the [Apollo Query Documentation](https://www.apollographql.com/docs/react/essentials/queries.html) [hint, hint]
 
 ##### Code Challenges
-* Please refer to the [DAY-02-CHALLENGE](https://github.com/ryanyogan/pokemon-team-picker/tree/DAY-02-CHALLENGE) branch which has some helpful little hints.  Yes, the app should be throwing errors, it will not render at the moment, fixing that would be a great start!
+Please refer to the [DAY-02-CHALLENGE](https://github.com/ryanyogan/pokemon-team-picker/tree/DAY-02-CHALLENGE) branch which has some helpful little hints.  Yes, the app should be throwing errors, it will not render at the moment, fixing that would be a great start!
 
-* We are using the Github Projects (basic board) for feature development:
-* * [DAY-02 In Progress Work](https://github.com/ryanyogan/pokemon-team-picker/projects/1#column-2791523)
-* * * These are your challenges, feel free to look for optimizations, get as fancy-pants as you would like.  However, at this point we are going for solidifying our understanding of using the `<Query />` component, thus do not feel "my implementation looks strange," the fun is in the learning process!
+* [DAY-02 Challenge - Feature Board](https://github.com/ryanyogan/pokemon-team-picker/projects/1#column-2791523)
+* These are your challenges, feel free to look for optimizations, get as fancy-pants as you would like.  However, at this point we are going for solidifying our understanding of using the `<Query />` component, thus do not feel "my implementation looks strange," the fun is in the learning process!
