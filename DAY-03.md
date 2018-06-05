@@ -18,7 +18,7 @@ Additionally, although I am not going to use this server implementation, it’s 
 
 I know throughout class that we will be doing something a little complex, I really want to drive home queries first, so let's get the app working with the new data set.  Notice how we have "Damage," can you find a way to show a Pokemon weakness now? It is time to start doing some data exploration in the GraphiQL / GraphQL Playground, really see what kind of data we have...  
 
-This data is now all stored in MongoDB, and this is going to allow us to perform some neat tricks!  Here is what the data looks like behind the scenes.
+This data is now all stored in MongoDB, and this is going to allow us to perform some neat tricks!  [Here is what the data looks like behind the scenes.](https://github.com/ryanyogan/pokemon-team-picker/issues/10)
 
 
 
