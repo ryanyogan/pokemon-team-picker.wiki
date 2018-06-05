@@ -25,4 +25,5 @@ We will be working off of simple sketches, and of course, a feature board! Which
 * * Note: This live site is updated to the latest HEAD in git, which will be the end of a day, e.g. DAY-01-FINAL
 * [Apollo Docs](https://www.apollographql.com/)
 * [GraphQL Official Site](https://graphql.org/)
+* [Live GraphQL Pokemon Server](https://pokemon-server.ryanyogan.com/graphql)
 * Slack Channel: `#graphql-dev-academy`
