@@ -18,6 +18,7 @@ We will be working off of simple sketches, and of course, a feature board! Which
 * [Day 2 - May 30th, 2018](https://github.com/ryanyogan/pokemon-team-picker/wiki/day-02)
 * [Day 3 - June 4th, 2018](https://github.com/ryanyogan/pokemon-team-picker/wiki/DAY-03)
 * [Day 4 / Day 5 - June 11th, 2018](https://github.com/ryanyogan/pokemon-team-picker/wiki/DAY-04---DAY-05)
+* [Day 6 - June 18th, 2018](https://github.com/ryanyogan/pokemon-team-picker/wiki/DAY-06)
 
 #### Resources
 * [Github Repository](https://github.com/ryanyogan/pokemon-team-picker)
